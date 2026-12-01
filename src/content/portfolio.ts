@@ -275,6 +275,7 @@ export const BOOT_NOTES: readonly string[] = [
 export const ACHIEVEMENTS: string[] = [
   "Sole selectee from IIT Madras, and the first across all IITs, for the Willings Programme — Japan industry placement, converted to Otsuka in Tokyo with the only intern Pre-Placement Offer",
   "Top 15 nationally — NCIIPC (Govt. of India) Startup India AI Grand Challenge, multilingual document understanding",
+  "Rank 11 of 369 — Lexsi AI Safety & Alignment Hackathon 2026, Agentic Fine-tuning track (Desi Agent, team of 2)",
   "Open-source contributor to Docling and Feast (Linux Foundation AI & Data) and Meshery (CNCF) — 7 merged PRs",
   "Selected from 200+ startups by IITM NIRMAAN (R.E.A.C.H.)",
 ];

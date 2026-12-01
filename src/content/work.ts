@@ -1085,7 +1085,7 @@ export const PROJECT_DOCS: Record<ProjectId, ProjectDoc> = {
   },
 
   /* ---------------------------------------------------------------- */
-  // Source: github.com/CyberRik/desi-agent — README results table and
+  // Source: github.com/Nah-I-d-hack/desi-agent — README results table and
   // results/*.json. A two-person build, credited jointly and written as
   // "we" at Ritankar's direction: the repo's R/F lanes and commit authors
   // don't reflect who did the work (much of the fine-tuning was his,
@@ -1096,7 +1096,7 @@ export const PROJECT_DOCS: Record<ProjectId, ProjectDoc> = {
     tier: "featured",
     role: "Co-builder · team of 2",
     period: "Nov 2026 – Present",
-    context: "Lexsi AI Safety & Alignment Hackathon · Track 3",
+    context: "Lexsi AI Safety & Alignment Hackathon · Track 3 · Rank 11 of 369",
     tagline:
       "A 3.35B banking agent for English, Hindi, Bengali, Hinglish and Banglish — task success 45.9% → 97.7%, above the 14B teacher it was distilled from",
     milestone: "current",
@@ -1192,11 +1192,12 @@ export const PROJECT_DOCS: Record<ProjectId, ProjectDoc> = {
       { when: "Nov 2026", what: "Robustness checks (validated OOD rewording, a perturbed bank, memorisation by similarity, BANKING77), the grounding guard and the write-up." },
       { when: "Nov 2026", what: "Desi Agent Lab live on Hugging Face, replaying the scored test traces." },
       { when: "Nov 2026", what: "Stage 2: multi-turn language-switch eval, audited reward_lang, two RFT rounds and multi-turn GRPO on Hugging Face Jobs, two seeds." },
+      { when: "Dec 2026", what: "Final results: Rank 11 of 369 submissions (Stage 2 finalist, 74/100). Repo moved to the team org; paper going to arXiv." },
     ],
     links: [
-      { label: "GitHub", href: "https://github.com/CyberRik/desi-agent" },
+      { label: "GitHub", href: "https://github.com/Nah-I-d-hack/desi-agent" },
       { label: "Live demo", href: "https://huggingface.co/spaces/ToolW/desi-agent-lab" },
-      { label: "Write-up", href: "https://github.com/CyberRik/desi-agent/blob/main/docs/ARTICLE.md" },
+      { label: "Write-up", href: "https://github.com/Nah-I-d-hack/desi-agent/blob/main/docs/ARTICLE.md" },
       { label: "Model", href: "https://huggingface.co/ToolW/desi-agent-tinyaya-sft-lora" },
       { label: "GRPO adapter", href: "https://huggingface.co/ToolW/desi-agent-tinyaya-grpo-mt-lora" },
     ],
