@@ -682,6 +682,59 @@ html.lenis body {
   line-height: 1.5;
   transition: color 0.3s;
 }
+/* "Live demo" marker on More-work rows and the case-study call to action */
+.b-index-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 12px;
+  vertical-align: 0.25em;
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+.b-index-live::before,
+.b-live-dot {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink);
+  animation: b-live-pulse 2s var(--ease) infinite;
+}
+.b-case-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  background: var(--ink);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.b-case-live .b-live-dot {
+  background: #fff;
+}
+.b-case-live:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+@keyframes b-live-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .b-index-live::before,
+  .b-live-dot {
+    animation: none;
+  }
+}
 .b-index-year {
   font-size: 13px;
   font-weight: 500;

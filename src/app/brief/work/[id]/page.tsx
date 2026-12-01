@@ -108,6 +108,7 @@ export default async function CaseStudy({
   const problem = realOne(p.problem);
   const arch = realOne(p.architecture.summary);
   const links = p.links.filter((l) => !isTodo(l.href));
+  const live = links.find((l) => /live/i.test(l.label));
 
   // next in reading order, wrapping — the page always hands you onward
   const next = PROJECT_DOCS[ORDER[(ORDER.indexOf(p.id) + 1) % ORDER.length]];
@@ -127,6 +128,19 @@ export default async function CaseStudy({
         </h1>
         <Reveal immediate delay={0.2}>
           <p className="b-case-tagline">{p.tagline}</p>
+          {live && (
+            <a
+              className="b-case-live"
+              href={live.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="b-live-dot" aria-hidden="true" />
+              {live.label.includes("—")
+                ? `Try ${live.label.split("—")[1].trim()} live ↗`
+                : "Try it live ↗"}
+            </a>
+          )}
         </Reveal>
 
         <Reveal immediate delay={0.3}>

@@ -251,6 +251,9 @@ function Work() {
                   <TransitionLink href={`/brief/work/${id}`} data-cursor="VIEW">
                     <span className="b-index-title">
                       {p.shortTitle ?? p.title}
+                      {liveOf(p) && (
+                        <span className="b-index-live">Live demo</span>
+                      )}
                     </span>
                     <span className="b-index-line">{p.tagline}</span>
                     <span className="b-index-year">{years(p.period)}</span>
