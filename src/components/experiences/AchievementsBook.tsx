@@ -77,7 +77,7 @@ export function AchievementsBook({ onClose }: PortalProps) {
                 Records
               </p>
               <p className="mt-1 font-serif text-[12px] tracking-[0.3em] text-[#a88d5c] italic">
-                R. Mondal
+                Ritankar M.
               </p>
             </div>
           </motion.div>
