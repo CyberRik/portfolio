@@ -1199,9 +1199,11 @@ export const PROJECT_DOCS: Record<ProjectId, ProjectDoc> = {
       { when: "Nov 2026", what: "Robustness checks (validated OOD rewording, a perturbed bank, memorisation by similarity, BANKING77), the grounding guard and the write-up." },
       { when: "Nov 2026", what: "Desi Agent Lab live on Hugging Face, replaying the scored test traces." },
       { when: "Nov 2026", what: "Stage 2: multi-turn language-switch eval, audited reward_lang, two RFT rounds and multi-turn GRPO on Hugging Face Jobs, two seeds." },
-      { when: "Dec 2026", what: "Final results: Rank 11 of 369 submissions (Stage 2 finalist, 74/100). Repo moved to the team org; paper going to arXiv." },
+      { when: "Dec 2026", what: "Final results: Rank 11 of 369 submissions (Stage 2 finalist, 74/100). Repo moved to the team org." },
+      { when: "Dec 2026", what: "Paper on arXiv (2612.09011, cs.CL), co-authored with Kanishk Sagar." },
     ],
     links: [
+      { label: "Paper (arXiv)", href: "https://arxiv.org/abs/2612.09011" },
       { label: "GitHub", href: "https://github.com/Nah-I-d-hack/desi-agent" },
       { label: "Live demo", href: "https://huggingface.co/spaces/ToolW/desi-agent-lab" },
       { label: "Write-up", href: "https://github.com/Nah-I-d-hack/desi-agent/blob/main/docs/ARTICLE.md" },
