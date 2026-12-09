@@ -134,7 +134,10 @@ const MERGED = OPEN_SOURCE.filter((c) => c.merged);
 /** "docling-serve" and "Docling" are one upstream: Docling */
 const upstreamOf = (project: string) => {
   const base = project.split("-")[0];
-  return base[0].toUpperCase() + base.slice(1);
+  // Leave names that already carry their own casing ("vLLM") alone.
+  return base === base.toLowerCase()
+    ? base[0].toUpperCase() + base.slice(1)
+    : base;
 };
 const UPSTREAMS = [...new Set(MERGED.map((c) => upstreamOf(c.project)))];
 const UPSTREAMS_ALL = [

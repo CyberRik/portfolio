@@ -276,7 +276,7 @@ export const ACHIEVEMENTS: string[] = [
   "Sole selectee from IIT Madras, and the first across all IITs, for the Willings Programme — Japan industry placement, converted to Otsuka in Tokyo with the only intern Pre-Placement Offer",
   "Top 15 nationally — NCIIPC (Govt. of India) Startup India AI Grand Challenge, multilingual document understanding",
   "Rank 11 of 369 — Lexsi AI Safety & Alignment Hackathon 2026, Agentic Fine-tuning track (Desi Agent, team of 2; paper on arXiv)",
-  "Open-source contributor to Docling and Feast (Linux Foundation AI & Data) and Meshery (CNCF) — 8 merged PRs",
+  "Open-source contributor to Docling and Feast (Linux Foundation AI & Data) and Meshery (CNCF) — 10 merged PRs",
   "Selected from 200+ startups by IITM NIRMAAN (R.E.A.C.H.)",
 ];
 
@@ -312,10 +312,12 @@ export interface Contribution {
   merged: string | null;
 }
 
-// Pulled from GitHub (`gh search prs --author CyberRik`) on 2026-12-08.
+// Pulled from GitHub (`gh search prs --author CyberRik`) on 2026-12-10.
 // Merged PRs are claims; open ones are shown as "in review" and must be
 // flipped (or removed) when they land or close. Newest first.
 export const OPEN_SOURCE: Contribution[] = [
+  { project: "Docling", org: "LF AI & Data", repo: "docling-project/docling", pr: 5819, what: "A streamed .dclx archive now converts like a file and leaves no temp copy behind", merged: "2026-12" },
+  { project: "Feast", org: "LF AI & Data", repo: "feast-dev/feast", pr: 7328, what: "HBase online store: reads stay aligned when an entity has no row, and event timestamps (and so ttl) work again", merged: "2026-12" },
   { project: "Meshery", org: "CNCF", repo: "meshery/meshery", pr: 25224, what: "Playground: the nightly cluster cleanup no longer deletes starting-up (Pending) pods in protected namespaces", merged: "2026-12" },
   { project: "Meshery", org: "CNCF", repo: "meshery/meshery", pr: 23765, what: "Docker Extension proxy: login and logout no longer hang without a websocket client, a send-on-closed-channel race is gone, and the auth token is kept out of the logs", merged: "2026-11" },
   { project: "Docling", org: "LF AI & Data", repo: "docling-project/docling", pr: 4636, what: "EPUB images whose source carries a query string or #fragment now load", merged: "2026-11" },
@@ -329,8 +331,8 @@ export const OPEN_SOURCE: Contribution[] = [
   { project: "Meshery", org: "CNCF", repo: "meshery/meshery", pr: 23764, what: "Docker Extension: removed dead service-mesh adapter code and ten unused icons", merged: null },
   { project: "docling-core", org: "LF AI & Data", repo: "docling-project/docling-core", pr: 932, what: "Chunker: only split Markdown tables by columns", merged: null },
   { project: "docling-core", org: "LF AI & Data", repo: "docling-project/docling-core", pr: 854, what: "Chunker: keep a table caption in the same window as its table", merged: null },
-  { project: "Feast", org: "LF AI & Data", repo: "feast-dev/feast", pr: 7328, what: "HBase online store: reads stay aligned when an entity has no row, and event timestamps (and so ttl) work again", merged: null },
-  { project: "Docling", org: "LF AI & Data", repo: "docling-project/docling", pr: 5819, what: "A streamed .dclx archive now converts like a file and leaves no temp copy behind", merged: null },
+  { project: "Feast", org: "LF AI & Data", repo: "feast-dev/feast", pr: 7331, what: "Hazelcast online store: an entity missing one feature still returns the others, and results stay in request order", merged: null },
+  { project: "vLLM", org: "PyTorch Foundation", repo: "vllm-project/vllm", pr: 72911, what: "Cohere-compatible chat endpoint: the thinking token budget a client asks for is now enforced", merged: null },
 ];
 
 /* ------------------------------------------------------------------ */
