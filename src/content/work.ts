@@ -1604,7 +1604,7 @@ export const MILESTONES: Milestone[] = [
       "Docling (Linux Foundation AI & Data) — 4 merged PRs: HTML links and images outside the base directory no longer fail a conversion; EPUB images in single quotes, percent-escaped paths, or with a query or fragment now load; a streamed .dclx archive converts like a file and leaves no temp copy",
       "docling-serve — merged PR: the default code/formula preset now points at a preset Docling actually ships",
       "Meshery (CNCF) — 3 merged PRs: the Docker Extension proxy no longer hangs on login or logout without a websocket client, with a race fix and the auth token kept out of its logs; the nightly playground cleanup no longer deletes starting-up pods in protected namespaces; fixed the Helm Snapshot install URL and plugin usage in the docs",
-      "Feast (Linux Foundation AI & Data) — 2 merged PRs: the DynamoDB online store now warms up its whole connection pool at startup instead of a single connection; HBase online reads stay aligned with the requested entities and return event timestamps again",
+      "Feast (Linux Foundation AI & Data) — 3 merged PRs: the DynamoDB online store now warms up its whole connection pool at startup instead of a single connection; HBase online reads stay aligned with the requested entities and return event timestamps again; Hazelcast online reads return partial rows and keep request order",
       "Placement preparation",
       "AI systems and distributed systems",
     ],
