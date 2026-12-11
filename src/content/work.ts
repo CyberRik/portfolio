@@ -1605,6 +1605,7 @@ export const MILESTONES: Milestone[] = [
       "docling-serve — merged PR: the default code/formula preset now points at a preset Docling actually ships",
       "Meshery (CNCF) — 3 merged PRs: the Docker Extension proxy no longer hangs on login or logout without a websocket client, with a race fix and the auth token kept out of its logs; the nightly playground cleanup no longer deletes starting-up pods in protected namespaces; fixed the Helm Snapshot install URL and plugin usage in the docs",
       "Feast (Linux Foundation AI & Data) — 3 merged PRs: the DynamoDB online store now warms up its whole connection pool at startup instead of a single connection; HBase online reads stay aligned with the requested entities and return event timestamps again; Hazelcast online reads return partial rows and keep request order",
+      "vLLM (PyTorch Foundation) — merged PR: the Cohere-compatible chat endpoint now enforces the thinking token budget a client asks for, instead of silently ignoring it",
       "Placement preparation",
       "AI systems and distributed systems",
     ],
