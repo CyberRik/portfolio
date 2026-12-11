@@ -196,6 +196,10 @@ function Hero() {
                 <dd>Final year, IIT Madras</dd>
               </div>
               <div>
+                <dt>Next</dt>
+                <dd>Software Engineer, Capital One · mid-2027</dd>
+              </div>
+              <div>
                 <dt>Latest</dt>
                 <dd>
                   {latest.company}, {latest.location.split(" · ")[0]}
@@ -394,7 +398,8 @@ function About() {
           </Reveal>
           <Reveal delay={0.08}>
             <p className="b-body">
-              I’m Ritankar, an AI and LLM engineer studying at IIT Madras.
+              I’m Ritankar, an AI and LLM engineer studying at IIT Madras,
+              joining Capital One as a Software Engineer in mid-2027.
               Across four industry internships I’ve shipped both the model and
               the systems that keep it running: fine-tuning, benchmarking and
               serving tool-calling LLMs on constrained GPU hardware, and
